@@ -19,15 +19,10 @@ modules:
       - source: system
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
-  - type: rpm-ostree
-    repos: []
-      # - https://copr.fedorainfracloud.org/coprs/atim/starship/repo/fedora-%OS_VERSION%/atim-starship-fedora-%OS_VERSION%.repo
+  - type: dnf
     install:
+    packages:
       - podman-compose
-      # sudo sed 's/#firewall_backend.*$/firewall_backend = \"iptables\"/' /etc/libvirt/network.conf
-    remove: []
-      # example: removing firefox (in favor of the flatpak)
-      # "firefox" is the main package, "firefox-langpacks" is a dependency
   - type: default-flatpaks
     configurations:
       - scope: user
