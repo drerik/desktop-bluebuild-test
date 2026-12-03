@@ -6,7 +6,9 @@ name: bluefin
 description: Bluefin deployment
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/ublue-os/bluefin
+# base-image: ghcr.io/ublue-os/bluefin
+# Uses the dakota base image
+base-image: ghcr.io/projectbluefin/dakota
 image-version: stable # latest is also supported if you want new updates ASAP
 
 # module configuration, executed in order
