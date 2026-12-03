@@ -21,8 +21,8 @@ modules:
 
   - type: dnf
     install:
-    packages:
-      - podman-compose
+      packages:
+        - podman-compose
   - type: default-flatpaks
     configurations:
       - scope: user
