@@ -28,12 +28,12 @@ modules:
         repo:
           # you can override the title to make inclusion of both system and user repos clearer
           title: Flathub (user)
-          install: []
+        install: []
       - notify: true
         scope: system
         repo:
           title: Flathub (system)
-          install: []
+        install: []
 #   - type: rl-theme
 #     source: local
   - type: netbird

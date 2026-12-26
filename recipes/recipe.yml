@@ -43,19 +43,18 @@ modules:
       - notify: true
         scope: system
         repo:
-          title: Flathub (system)      
-          install:
-            - com.vivaldi.Vivaldi
-            - com.spotify.Client
-            - io.github.hrkfdn.ncspot
-            - com.nextcloud.desktopclient.nextcloud
-            - com.bitwarden.desktop
-            - md.obsidian.Obsidian
-            - com.mattermost.Desktop
-            - org.chromium.Chromium
-            - com.slack.Slack
-            - org.remmina.Remmina
-            - com.jgraph.drawio.desktop
-            - org.gnome.DejaDup
+          title: Flathub (system)
+        install:
+          - com.vivaldi.Vivaldi
+          - com.spotify.Client
+          - io.github.hrkfdn.ncspot
+          - com.nextcloud.desktopclient.nextcloud
+          - com.bitwarden.desktop
+          - md.obsidian.Obsidian
+          - com.mattermost.Desktop
+          - org.chromium.Chromium
+          - com.slack.Slack
+          - org.remmina.Remmina
+          - com.jgraph.drawio.desktop
+          - org.gnome.DejaDup
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
-

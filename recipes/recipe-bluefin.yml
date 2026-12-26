@@ -31,18 +31,17 @@ modules:
         repo:
           # you can override the title to make inclusion of both system and user repos clearer
           title: Flathub (user)
-          install:
-            - com.bitwarden.desktop
-            - com.vivaldi.Vivaldi
-            - com.spotify.Client
+        install:
+          - com.bitwarden.desktop
+          - com.vivaldi.Vivaldi
+          - com.spotify.Client
       - notify: true
         scope: system
         repo:
-          title: Flathub (system)      
-          install: []
+          title: Flathub (system)
+        install: []
   - type: netbird
     source: local
   - type: nm-wwan
     source: local
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
-
